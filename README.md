@@ -50,6 +50,23 @@ Contributed to [NuGuard v0.9.17](https://github.com/NuGuardAI/nuguard/releases/t
 [My merged pull requests](https://github.com/NuGuardAI/nuguard/pulls?q=is%3Apr+author%3Avirinchisai+is%3Amerged)
 · [Release notes](https://github.com/NuGuardAI/nuguard/releases/tag/v0.9.17)
 
+## Blog: The Harness Files
+
+### [Explore the interactive blog](https://virinchisai.github.io/the-harness-files/)
+
+Three cases about coding agents, tests, and benchmark evidence. Inspect the
+clues, choose an answer, and explore why a passing test does not prove a fix
+is correct.
+
+| Part | Read the post | What it covers |
+| --- | --- | --- |
+| 1 | [Introduction](https://virinchisai.github.io/the-harness-files/part-1/) | How agent harnesses turn proposed actions into results, with a runnable cart-testing exercise. |
+| 2 | [Literature review](https://virinchisai.github.io/the-harness-files/part-2/) | Four papers on coding agents and what their evaluations can tell us. |
+| 3 | [NuGuard case study](https://virinchisai.github.io/the-harness-files/part-3/) | Reasoning settings, repeated runs, and the evidence needed to interpret benchmark results. |
+
+[Play the three cases](https://virinchisai.github.io/the-harness-files/)
+· [Browse the blog source](https://github.com/virinchisai/the-harness-files)
+
 ## Featured Projects
 
 ### [SentinelAI — Secure Enterprise AI Workspace](https://github.com/virinchisai/sentinel-ai)
