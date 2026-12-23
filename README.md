@@ -69,6 +69,21 @@ is correct.
 
 ## Featured Projects
 
+### [Session Dispatcher — Claude Code Session Office](https://github.com/virinchisai/session-dispatcher)
+
+A VS Code extension that shows all running Claude Code sessions as a pixel
+office. A community project, not made or endorsed by Anthropic.
+
+- Shows which sessions are working, waiting for you, or free.
+- Turns GitHub review requests, mentions, and failed checks into drafts; from
+  the office, nothing is posted until you approve.
+- Open source under the MIT license, for macOS; Windows support is experimental.
+
+[VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=virinchisaiathmakuri.session-dispatcher)
+· [Screenshot](https://raw.githubusercontent.com/virinchisai/session-dispatcher/main/docs/office.png)
+
+`VS Code` `TypeScript` `Python` `Claude Code` `GitHub`
+
 ### [SentinelAI — Secure Enterprise AI Workspace](https://github.com/virinchisai/sentinel-ai)
 
 A self-hostable AI workspace for document investigation and approved actions
